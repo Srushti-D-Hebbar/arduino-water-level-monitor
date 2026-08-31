@@ -1,0 +1,25 @@
+### Footprint positions - created on 2026-08-12T22:42:05 ###
+### Printed by KiCad version 10.0.3
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                Package                                     PosX       PosY       Rot  Side
+C1        100nF              C_0805_2012Metric                       121.2100  -127.5000   90.0000  top
+C2        10uF               C_1206_3216Metric                       121.2600  -131.9300  -90.0000  top
+C3        100nF              C_0805_2012Metric                       116.4000  -110.3650   90.0000  top
+C4        10uF               C_1206_3216Metric                       116.3500  -114.7650  -90.0000  top
+D1        1N4007             D_DO-41_SOD81_P10.16mm_Horizontal       120.6900   -92.5250  180.0000  top
+J2        Conn_01x16_Pin     PinHeader_1x16_P2.54mm_Vertical         125.5300  -132.3250  180.0000  top
+J3        RELAY_OUT          PinHeader_1x03_P2.54mm_Vertical         104.7600   -84.2750  180.0000  top
+J4        POWER_IN           PinHeader_1x02_P2.54mm_Vertical         187.2600  -106.9850    0.0000  top
+K1        SANYOU_SRD_Form_C  Relay_SPDT_SANYOU_SRD_Series_Form_C     109.3700   -81.6750    0.0000  top
+Q1        2N2219             TO-39-3                                 109.8400  -102.4250   90.0000  top
+R1        1k                 R_0805_2012Metric                       117.3500  -100.8750  180.0000  top
+R3        220R               R_0805_2012Metric                       121.2800   -97.9925  -90.0000  top
+R4        10k                R_0805_2012Metric                       112.9900  -131.9650    0.0000  top
+R5        10k                R_0805_2012Metric                       111.0800  -117.6950    0.0000  top
+RV1       10k                Potentiometer_Bourns_3224J_Horizontal   118.6900  -121.8150  180.0000  top
+SW1       SET                SW_SPST_B3S-1000                        110.5500  -125.0750  -90.0000  top
+SW2       AUTO/MANUAL        SW_SPST_B3S-1000                        109.8300  -111.0300  -90.0000  top
+U1        Arduino_UNO_R3     Arduino_UNO_R3                          180.9500   -96.7100  -90.0000  top
+U2        HC-SR04            PinHeader_1x04_P2.54mm_Vertical         120.2000  -112.6050  180.0000  top
+## End

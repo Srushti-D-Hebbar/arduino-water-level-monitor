@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "author": "Srushti",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 19.8, "left": 9, "attrs": {} },
+    { "type": "wokwi-lcd1602", "id": "lcd1", "top": -217.37, "left": 16, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -145.3, "left": -192.2, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -53.65,
+      "left": 259.2,
+      "attrs": { "value": "1000" }
+    },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -180.9, "left": 418.3, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 102.2,
+      "left": 326.4,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    { "type": "wokwi-slide-switch", "id": "sw1", "top": 52.4, "left": 415.9, "attrs": {} },
+    { "type": "wokwi-ks2e-m-dc5", "id": "relay1", "top": 52.5, "left": 551.3, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -80.4,
+      "left": 637.4,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -15.25,
+      "left": 681.6,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "lcd1:VSS", "uno:GND.1", "black", [ "v48", "h67.2" ] ],
+    [ "uno:5V", "lcd1:VDD", "red", [ "v29.3", "h-208", "v-288", "h105.6" ] ],
+    [ "pot1:GND", "lcd1:VSS", "black", [ "v28.8", "h211.2", "v-9.6" ] ],
+    [ "pot1:SIG", "lcd1:V0", "green", [ "v19.2", "h-0.4" ] ],
+    [ "pot1:VCC", "lcd1:VDD", "red", [ "v9.6", "h114.4" ] ],
+    [ "lcd1:RS", "uno:2", "green", [ "v86.4", "h160" ] ],
+    [ "lcd1:RW", "lcd1:VSS", "black", [ "v48", "h9.5" ] ],
+    [ "lcd1:E", "uno:3", "#8f4814", [ "v57.6", "h124.8" ] ],
+    [ "lcd1:D4", "uno:4", "orange", [ "v67.2", "h67.2" ] ],
+    [ "lcd1:D5", "uno:5", "blue", [ "v48", "h48.1" ] ],
+    [ "lcd1:D6", "uno:6", "green", [ "v38.4", "h38.6" ] ],
+    [ "lcd1:D7", "uno:7", "gold", [ "v28.8", "h19.5" ] ],
+    [ "lcd1:A", "r1:1", "cyan", [ "v9.6", "h38.3", "v28.8" ] ],
+    [ "r1:2", "lcd1:VDD", "cyan", [ "v-19.2", "h-1.2" ] ],
+    [ "lcd1:K", "lcd1:RW", "black", [ "v28.8", "h-105.6", "v-28.8" ] ],
+    [ "ultrasonic1:TRIG", "uno:8", "purple", [ "v76.8", "h-326.8" ] ],
+    [ "ultrasonic1:VCC", "uno:5V", "red", [ "v316.8", "h-316.8" ] ],
+    [ "ultrasonic1:ECHO", "uno:9", "green", [ "v96", "h-337.6" ] ],
+    [ "btn1:2.l", "uno:GND.3", "black", [ "v105.8", "h-138.4" ] ],
+    [ "ultrasonic1:GND", "uno:GND.3", "black", [ "v326.4", "h-1.2" ] ],
+    [ "btn1:1.r", "uno:10", "white", [ "v-57.6", "h0.2" ] ],
+    [ "sw1:1", "uno:11", "yellow", [ "v9.6", "h-268.8", "v-19.2" ] ],
+    [ "sw1:2", "uno:GND.3", "black", [ "v153.6", "h-243.9" ] ],
+    [ "relay1:COIL1", "uno:GND.3", "black", [ "v154.8", "h-433.3" ] ],
+    [ "relay1:COIL2", "uno:12", "orange", [ "v-19.2", "h-481.8" ] ],
+    [ "relay1:P1", "uno:5V", "red", [ "v145.2", "h-427.3" ] ],
+    [ "led1:A", "r2:1", "red", [ "v0" ] ],
+    [ "led1:C", "relay1:COIL1", "black", [ "v0" ] ],
+    [ "r2:2", "relay1:NC1", "red", [ "v115.2", "h-164.4" ] ]
+  ],
+  "dependencies": {}
+}
